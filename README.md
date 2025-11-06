@@ -1,22 +1,22 @@
-#Electric Vehicle Market Analysis 2025
-🚀### Project Overview
+# Electric Vehicle Market Analysis 2025
+### 🚀 Project Overview
 This project presents a comprehensive analysis of the 2025 electric vehicle (EV) market landscape. The goal was to identify key trends, performance metrics, and market segments to understand the current state and future direction of the EV industry. Through data cleaning, statistical analysis, and interactive visualization, this analysis provides actionable insights for consumers, manufacturers, and industry stakeholders.
 
 🛠️ ##Tools & Technologies
-* ***Data Preparation & Transformation: Power Query
+*  **Data Preparation & Transformation**: Power Query
 
-* ***Data Analysis & Modeling: DAX (Data Analysis Expressions)
+* **Data Analysis & Modeling**: DAX (Data Analysis Expressions)
 
-* ***Data Visualization: Power BI
+* **Data Visualization:** Power BI
 
-* ***Project Management: Notion (for task tracking and timeline management)
+* **Project Management:** Notion (for task tracking and timeline management)
 
-📊 ##Dataset Description
+##📊 Dataset Description
 The analysis uses a comprehensive EV dataset containing 20 key metrics across various vehicle models:
 
-* ***Category	Key Metrics
-* ***Vehicle Identity	Brand, Model, Segment
-* ***Performance	Top Speed, Acceleration (0-100 km/h), Torque (Nm)
+* Category	Key Metrics
+* Vehicle Identity	Brand, Model, Segment
+*Performance	Top Speed, Acceleration (0-100 km/h), Torque (Nm)
 * ***Battery & Range	Battery Capacity, Battery Type, Range (Km), Efficiency (Wh/Km)
 * ***Physical Dimensions	Length, Width, Height, Cargo Volume, Seats
 * ***Technical Specs	Number of Cells, Charge Port, Drivetrain
