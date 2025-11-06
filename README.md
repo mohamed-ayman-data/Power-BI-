@@ -14,36 +14,49 @@ Electric Vehicle Market Analysis 2025
   Project Management: Notion (for task tracking and timeline management)
 
 📊 Dataset Description
-The analysis uses a comprehensive EV dataset containing 20 key metrics across various vehicle models:
 
-Category	Key Metrics
-Vehicle Identity	Brand, Model, Segment
-Performance	Top Speed, Acceleration (0-100 km/h), Torque (Nm)
-Battery & Range	Battery Capacity, Battery Type, Range (Km), Efficiency (Wh/Km)
-Physical Dimensions	Length, Width, Height, Cargo Volume, Seats
-Technical Specs	Number of Cells, Charge Port, Drivetrain
+  ==> 1 Table : with 20 columns include 
+  # Brand 
+  # Model 
+  # Top Speed
+  # battery capacity 
+  # battery Type 
+  # Num of Cells 
+  # Torque - nm 
+  # Efficiency Wh/km 
+  # Range-Km
+  # acceleration from 0 to 100
+  # charge port 
+  # Cargo volume 
+  # Seats 
+  # Drivetrain 
+  # Segment 
+  # Length-mm
+  # width-mm 
+  # high -mm 
+
 🔄 Analytical Process
-1. Problem Definition & Objectives
-Business Understanding: Analyze the competitive landscape of the 2025 EV market
+  1. Problem Definition & Objectives
+     Business Understanding: Analyze the competitive landscape of the 2025 EV market
 
-Key Objectives:
+    Key Objectives:
 
-  Identify leading brands and models across performance categories
+      Identify leading brands and models across performance categories
 
-  Analyze the relationship between battery capacity and vehicle range
+      Analyze the relationship between battery capacity and vehicle range
 
-  Segment vehicles by price, performance, and consumer use-cases
+      Segment vehicles by price, performance, and consumer use-cases
 
-  Compare efficiency metrics across different vehicle segments
+      Compare efficiency metrics across different vehicle segments
 
 2. Key Analytical Questions
   Which brands dominate different performance categories (range, acceleration, efficiency)?
 
-  What is the typical trade-off between battery capacity and vehicle range?
+        What is the typical trade-off between battery capacity and vehicle range?
 
-  How do vehicle segments (SUV, Sedan, Compact) differ in efficiency and performance?
+        How do vehicle segments (SUV, Sedan, Compact) differ in efficiency and performance?
 
-  What are the emerging trends in battery technology and charging capabilities?
+        What are the emerging trends in battery technology and charging capabilities?
 
 3. Data Preparation & Cleaning
   Data Extraction: Loaded and transformed raw CSV data using Power Query
@@ -52,43 +65,43 @@ Key Objectives:
 
   Data Cleansing:
 
-  Removed empty and duplicate rows
+      Removed empty and duplicate rows
 
-  Standardized measurement units and naming conventions
+      Standardized measurement units and naming conventions
 
-  Validated data consistency across related columns
+      Validated data consistency across related columns
 
-  Handled outliers in performance metrics
+      Handled outliers in performance metrics
 
 4. Data Exploration & Analysis
-  Statistical Analysis: Calculated correlations between key variables
+      Statistical Analysis: Calculated correlations between key variables
 
-  Trend Identification: Analyzed patterns across brands, segments, and technical specifications
+      Trend Identification: Analyzed patterns across brands, segments, and technical specifications
 
-  Segment Analysis: Compared performance metrics across vehicle categories
+      Segment Analysis: Compared performance metrics across vehicle categories
 
-  DAX Measures Created:
+      DAX Measures Created:
 
-  Efficiency ratios (Range per kWh)
+      Efficiency ratios (Range per kWh)
 
-  Performance scores (Acceleration-to-Torque ratios)
+      Performance scores (Acceleration-to-Torque ratios)
 
-  Segment averages and benchmarks
+      Segment averages and benchmarks
 
 5. Data Visualization & Dashboard Design
-Interactive Dashboard: Created multi-page Power BI report with cross-filtering capabilities
+  Interactive Dashboard: Created multi-page Power BI report with cross-filtering capabilities
 
   Key Visualizations:
 
-  Brand performance comparison charts
+      Brand performance comparison charts
 
-  Range vs. Battery Capacity scatter plots with trend lines
+      Range vs. Battery Capacity scatter plots with trend lines
 
-  Segment efficiency heat maps
+      Segment efficiency heat maps
 
-  Technical specifications comparison tables
+      Technical specifications comparison tables
 
-  Insight Highlighting: Used conditional formatting and focused visuals to emphasize key findings
+      Insight Highlighting: Used conditional formatting and focused visuals to emphasize key findings
 
 📈 Key Insights & Business Implications
 [Add your specific findings here after completing the analysis]
