@@ -2,7 +2,12 @@ Electric Vehicle Market Analysis 2025
 
 
 🚀 Project Overview
+
+
+
   This project presents a comprehensive analysis of the 2025 electric vehicle (EV) market landscape. The goal was to    identify key trends, performance metrics, and market segments to understand the current state and future direction    of the EV industry. Through data cleaning, statistical analysis, and interactive visualization, this analysis         provides actionable insights for consumers, manufacturers, and industry stakeholders.
+
+
 
 🛠️ Tools & Technologies
   Data Preparation & Transformation: Power Query
@@ -12,6 +17,8 @@ Electric Vehicle Market Analysis 2025
   Data Visualization: Power BI
 
   Project Management: Notion (for task tracking and timeline management)
+
+
 
 📊 Dataset Description
 
