@@ -26,8 +26,7 @@
    - Created calculated measures:
      ```dax
      Range Efficiency = DIVIDE([Range-Km], [Battery Capacity])
-   ```
-   
+   ```   
 4. **Visualization**
    - Built interactive Power BI dashboard
    - Designed comparative analysis views
@@ -35,5 +34,5 @@
 ## 📁 Repository Structure
    - **Script :** include python code and basic mesures
    - **DashBoard:** Include the Visuals
-   - **EV.csv file **
-   - **brand.csv file ** 
+   - **EV.csv file**
+   - **brand.csv file** 
