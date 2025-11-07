@@ -6,6 +6,7 @@
 ## 🛠️ Tools & Technologies
 - **Data Analysis:** Power BI, DAX, Power Query
 - **Data Processing:** Data cleaning and transformation
+- **Chatgpt:** python script 
 - **Project Management:** Notion
 
 ## 📈 Key Insights
@@ -15,19 +16,24 @@
 
 ## 🔍 Analysis Process
 1. **Data Collection**
-   - Collected dataset with 20+ specifications
+   - Collected dataset with 20 specifications
    - Cleaned missing values
    - Standardized measurement units
+   - add python script to import image_url
 
 2. **Data Modeling**
+   - Create a KPIs mesures
    - Created calculated measures:
      ```dax
      Range Efficiency = DIVIDE([Range-Km], [Battery Capacity])
-     ```
-   - Established relationships between tables
-
-3. **Visualization**
+   ```
+   
+4. **Visualization**
    - Built interactive Power BI dashboard
    - Designed comparative analysis views
 
 ## 📁 Repository Structure
+   - **Script :** include python code and basic mesures
+   - **DashBoard:** Include the Visuals
+   - **EV.csv file **
+   - **brand.csv file ** 
