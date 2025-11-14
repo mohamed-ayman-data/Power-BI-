@@ -49,7 +49,6 @@ After cleaning, the dataset represented **multiple EV brands** and **model categ
 - Built relationships between:
 - `EV` (main dataset)
 - `vehicle_images`
-- `brand_logos`
 - Added supporting tables for **battery capacity** and **speed filters**.
 
 ---
