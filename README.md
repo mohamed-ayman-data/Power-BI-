@@ -106,16 +106,18 @@ Vehicles optimized for speed and torque often show lower efficiency—key insigh
 ## 📁 Repository Structure
 Electric-Vehicle-in-2025/
 │
-├── electric_vhicle.csv
-├── README.md # Project overview and summary
-├── dashboard.pbix # Power BI report
+├── electric_vhicle.csv       # Data Sets
+├── README.md                 # Project overview and summary
+├── dashboard.pbix            # Power BI report
+│
 ├── /scripts
-│ ├── ev_image_scraper.py # Python web scraper for EV images
-│ ├── DAX_Measures.txt # Documented DAX measures
-│ └── PowerQuery_Steps.txt# Power Query transformation logic
+│   ├── ev_image_scraper.py   # Python web scraper for EV images
+│   ├── DAX_Measures.txt      # Documented DAX measures
+│   └── PowerQuery_Steps.txt  # Power Query transformation logic
+│
 └── /Dashboards
-├── dashboard-preview-1.png
-└── dashboard-preview-2.png
+    ├── dashboard-preview-1.png
+    └── dashboard-preview-2.png
 
 ---
 
