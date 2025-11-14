@@ -1,0 +1,130 @@
+==========================================
+DAX MEASURES — Electric Vehicle in 2025
+Author: Mohamed Ayman
+==========================================
+
+-- =======================================
+-- 🔋 Battery  Measures
+-- =======================================
+
+Average Battery Capacity (kWh) =
+AVERAGE ( EV[battery_capacity_kWh] )
+
+
+-- =======================================
+-- ⚡ Efficiency Measures
+-- =======================================
+
+-- Efficiency recalculated as Wh/km
+Efficiency (Wh per km) =
+DIVIDE (
+    EV[battery_capacity_kWh] * 1000,
+    EV[range_km]
+)
+
+Average Efficiency (Wh/km) =
+AVERAGE ( EV[Efficiency (Wh per km)] )
+
+-- Efficiency Rank (High / Mid / Low)
+Efficiency Rank =
+SWITCH (
+    TRUE(),
+    [Efficiency (Wh per km)] < 180, "High Efficiency",
+    [Efficiency (Wh per km)] >= 180 && [Efficiency (Wh per km)] <= 200, "Mid Efficiency",
+    [Efficiency (Wh per km)] > 200, "Low Efficiency",
+    "Uncategorized"
+)
+
+dynamic efficiency = VAR eff=SELECTEDVALUE(EV[Efficiency]) 
+VAR RE=SELECTEDVALUE(EV[Efficiency_Rank])
+RETURN
+ IF (
+    ISBLANK(eff),
+    "--",
+    eff &" Wh/Km"& UNICHAR(10)& RE &" efficiency" 
+    )
+
+-- =======================================
+-- 🚗 Performance Measures
+-- =======================================
+
+Average Top Speed (km/h) =
+AVERAGE ( EV[top_speed_km/h] ) 
+
+
+Max Top Speed (km/h) =
+MAX ( EV[top_speed_km/h] )
+
+-- Display top speed for selected model
+Top Speed Display =
+VAR TopSpeed = SELECTEDVALUES(EV[top_speed_kmh])
+RETURN
+    IF(
+        ISBLANK(TopSpeed),
+        "--",
+        TopSpeed & " Km/h"
+    )
+
+Average Torque (Nm) =
+AVERAGE ( EV[torque_Nm] )
+
+-- Display Drive train for selected model
+Drive train = VAR drive=SELECTEDVALUE(EV[drivetrain])
+RETURN
+IF(
+    ISBLANK(drive),
+    "--",
+    drive)
+
+-- Acceleration Measures
+Average Acceleration (0–100 km/h) =
+AVERAGE ( EV[acceleration_0_100_s] )
+
+-- Display ACCelration for selected model
+dynamic ACC = VAR ACCelration= SELECTEDVALUE(EV[acceleration_0_100_s])
+RETURN
+IF(
+    ISBLANK(ACCelration),
+    "--",
+    ACCelration & "s"
+)
+-- =======================================
+-- 🛣️ Range Measures
+-- =======================================
+
+Average Range (km) =
+AVERAGE ( EV[range_km] )
+
+
+-- =======================================
+-- 🚘 Vehicle Characteristics
+-- =======================================
+
+Vehicle Count =
+COUNTROWS ( EV )
+
+Model Count =
+DISTINCTCOUNT ( EV[model] )
+
+
+dynamic Brand = VAR Brand_values = SELECTEDVALUE(EV[brand])
+RETURN
+IF(
+    ISBLANK(Brand_values),
+    "Select A model",
+    Brand_values
+    )
+-- =======================================
+-- filters
+-- =======================================
+
+Speed filter = 
+IF(AVERAGE(EV[top_speed_kmh])<=Speed[Speed Value],1,0)
+
+Battary capacity filter = 
+IF(AVERAGE(EV[battery_capacity_kWh])<='Battery capacity'[Battery value],1,0)
+
+
+-- =======================================
+-- End of Measures
+-- =======================================
