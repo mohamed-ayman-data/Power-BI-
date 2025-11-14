@@ -20,6 +20,17 @@ This script highlights:
 - Workflow automation  
 - Practical real-world problem solving  
 
+## ⚠️ Important Note — Running the Python Script
+
+To run the `ev_image_scraper.py` script correctly, you **must** provide a text file named **`vehicle.txt`** or **`vehicle.csv`** in the same directory as the script.
+
+### Required:
+- The file **must** be named exactly: `vehicle.txt`
+- It should contain the list of EV *brand–model* pairs, one per line  
+  Example:
+  - Tesla Model 3
+  - BMW i4
+
 
 ---
 
@@ -50,11 +61,6 @@ The goal of this folder is to **demonstrate your end-to-end data analyst workflo
 ✔ Automation  
 ✔ Documentation Practices  
 ✔ Multi-tool Integration (Power BI + Python)
-
-Recruiters and hiring managers can quickly understand:
-- How you built the dashboard  
-- How you structured the backend logic  
-- How you prepared and enriched the dataset  
 
 ---
 
